@@ -1,0 +1,76 @@
+h1{
+    color:rgb(184, 55, 55);
+}
+h3{
+    color:rgb(184, 55, 55);
+}
+.upvote{
+    background: green;
+    color: aliceblue;
+}
+.post a{
+    color: purple;
+    background-color: yellow;
+}
+nav a{
+    color: hotpink;
+}
+p + h3{
+    text-decoration: underline;
+}
+.upvote + button{
+    background-color: cornflowerblue;
+    color: darkblue;
+}
+div > input{
+    background-color:darksalmon;
+}
+input[type]{
+    background-color: ghostwhite;
+}
+input[type="text"]{
+    color:green;
+}
+input[type="password"]{
+    color:red;
+}
+div[Id="myId"] p{
+    color : red;
+}
+button:hover{
+    color :white;
+    background-color:black;
+}
+h3:hover{
+    text-decoration-line: overline ;
+}
+button:active{
+    background-color: hotpink;
+    color:black;
+}
+p:active{
+    font-weight:bold;
+    color:green;
+}
+input[type="radio"]:checked+label{
+    color:red;
+    font-weight:bold;
+}
+div:nth-of-type(3n){
+    background-color:blanchedalmond;
+}
+h1::first-letter{
+    color:red;
+}
+p::first-line{
+    color:blue;
+}
+p::selection{
+    background-color: rgb(199,192,58);
+}
+h3{
+    background-color:yellow !important;
+}
+h3{
+    background-color: blue;
+}
