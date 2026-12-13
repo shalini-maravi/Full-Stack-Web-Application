@@ -1,0 +1,87 @@
+.container{
+    Height:100px;
+    width:200px;
+    background:pink;
+
+    animation-name:FontAnimation;
+    animation-duration:2s;
+    animation-timing-function:ease-in;
+    animation-delay:0;
+    animation-iteration-count: 3;
+    animation-direction:alternate;
+}
+
+@keyframes FontAnimation{
+    from{
+        width:10px;
+        font-size:20px;
+        background-color: aqua;
+        border-radius: 15px;
+
+    }
+    50%{
+        background-color: burlywood;
+    }
+    80%{
+        background-color: cornsilk;
+    }
+    to{
+        width:400px;
+        font-size:40px;
+        background-color:blanchedalmond
+    }
+}
+/* ---------------- Media Queries----------------- */
+h2{
+    background-color: yellow;
+    border:2px solid black;
+}
+
+@media(width:400px){
+    h2{
+    background-color: red;
+    color:white;
+    }
+    div{
+        Height:100px;
+        width:200px;
+        background-color: rgb(68, 68, 132) ;
+    }
+}
+@media(min-width:700px){
+    h2{
+        background-color:greenyellow;
+    }
+}
+@media(max-width:200px){
+    h2{
+        background-color:pink;
+    }
+}
+@media (orientation:landscape){
+    h2{
+        background-color: aqua;
+        color:brown;
+    }
+}
+
+/*-------------------- Z-Index --------------------- */
+
+.box{
+    height:100px;
+    Width:100px;
+    background-color: pink;
+    border : 2px solid black;
+}
+.one{
+    background:peru;
+    position:relative;
+    z-index:1;
+
+}
+.two{
+    background-color: bisque;
+    position:relative;
+    bottom:50px;
+
+}
