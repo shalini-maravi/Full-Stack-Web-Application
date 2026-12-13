@@ -1,0 +1,125 @@
+/* div{
+    width:100px;
+    height:100px;
+    background-color: #00ff7b6c;
+    /* transition:1s 1s;
+    margin:0 auto;
+    margin-top: 10px;
+    transition: margin-top 2s ease-in-out 0.2s;
+} */
+/* #opacity{
+    background-color: #ffa511;
+    opacity: 1;
+} *//*
+div:hover{
+    margin-top:400px;
+    background-color: pink;
+} */
+
+/* section{
+    margin-top:100px;
+}
+div{
+    width:200px;
+    height:50px;
+    text-align:center;
+    background-color:#7aad6a;
+    border:2px solid black;
+    margin:10px auto;
+}
+div:nth-of-type(2n){
+    background-color:#f7db6a;
+}
+
+div:nth-of-type(3n){
+    background-color:#ebb02d;
+}
+#one{
+    transform:rotate(100deg);
+}
+#two{
+    transform:scale(0.5 ,2);
+}
+#three{
+    transform:translateX(-100px);
+}
+#four{
+    transform:skew(30deg);
+}
+#five{
+    transform:rotate(30deg) translateX(150px);
+} */
+
+/* div{
+    width:200px;
+    height:50px;
+    text-align:center;
+    background-color:#7aad6a;
+    margin:10px auto;
+    box-shadow: 2px 2px 10px black;
+} */
+
+/* div{
+    color:white;
+    width:400px;
+    height:200px;
+    background-color:#7aa874;
+    margin:10px auto;
+    background-image:url("bgimage.jpg");
+    background-size:cover;
+}  */
+/* --------------------------------------------------- */
+/* .card{
+    width:200px;
+    height:200px;
+    border:2px solid black; 
+    display:inline-block;
+    margin: 10px;
+    border-radius:5px;
+    box-shadow: 0 4px 8px black;
+    transition: 1s;
+}
+.desc{
+    padding:0 2px 0 2px;
+}
+img{
+    width:100%;
+    border-radius: 5px 5px 0 0;
+}
+.card:hover{
+    box-shadow:0 8px 16px goldenrod;
+} */
+ /* ----------------------------------------- */
+ div{
+    height:100px;
+    width: 100px;
+    background-color: green;
+    text-align:center;
+    border:3px solid black;
+    margin:20px;
+    display:inline-block;
+ }
+ #static{
+    background-color: yellow;
+    position:static;
+    top: 100px;
+    left:100px;
+ }
+ #Relative{
+    background-color: yellow;
+    position:Relative;
+    top: 100px;
+    left:100px;
+ }
+ #Absolute{
+    background-color: yellow;
+    position:Absolute;
+    top: 100px;
+    left:100px;
+ }
+ #Fixed{
+    background-color: yellow;
+    position:Fixed;
+    top: 100px;
+    left:100px;
+ }
